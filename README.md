@@ -190,7 +190,7 @@ Le tableau de bord Power BI offre une vision complète des tendances météo :
 ## 👨‍💻 Auteurs  
 
 **Ibrahima FALL**  
-🎓 Master – Systèmes, Réseaux & Télécommunications à l'Ecole Supérieure Polytechnique de Dakar (ESP-UCAD)  
+🎓 Master – Systèmes, Réseaux & Télécommunications à l'École Supérieure Polytechnique de Dakar (ESP-UCAD)  
 📧 ibrahimafall3110@gmail.com  
 🖥️ Projet réalisé dans le cadre de la certification Data Engineering – FORCE-N Sénégal
  
